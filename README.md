@@ -27,4 +27,8 @@
   </picture>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sh4rron&label=profile%20views&color=14b8a6&style=flat-square" alt="Profile views" />
+</p>
+
 <img src="./assets/footer.svg" width="100%" alt="Experience is the name everyone gives to their mistakes." />
